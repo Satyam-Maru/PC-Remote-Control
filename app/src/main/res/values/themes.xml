@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.RemoteControl" parent="android:Theme.Material.NoActionBar" />
+</resources>

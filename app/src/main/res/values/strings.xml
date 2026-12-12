@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Remote Control</string>
+    <string name="notification_channel_name">Bluetooth HID Connection</string>
+    <string name="notification_channel_description">Keeps the Bluetooth trackpad connection active while in use.</string>
+    <string name="notification_title_connected">Connected to %1$s</string>
+    <string name="notification_title_connecting">Connecting to %1$s…</string>
+    <string name="notification_title_ready">Bluetooth Trackpad Ready</string>
+    <string name="notification_action_disconnect">Disconnect</string>
+</resources>

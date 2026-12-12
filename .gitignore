@@ -1,0 +1,34 @@
+# Gradle & Kotlin caches / build outputs
+.gradle/
+.kotlin/
+/build/
+/app/build/
+**/build/
+*.hprof
+
+# Built application artifacts
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Local machine & signing secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Native build folders
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ / VS Code
+*.iml
+.idea/
+/captures/
+.navigation/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
